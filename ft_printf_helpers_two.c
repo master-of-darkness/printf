@@ -9,7 +9,7 @@
 /*   Updated: 2026-05-08 14:21:18 by olnovyts         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "libft.h"
+#include "libft/libft.h"
 #include <stdarg.h>
 #include <unistd.h>
 

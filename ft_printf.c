@@ -6,10 +6,10 @@
 /*   By: olnovyts <olnovyts@student.42.fr>          #+#  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026-05-08 12:57:23 by olnovyts          #+#    #+#             */
-/*   Updated: 2026-05-08 12:57:23 by olnovyts         ###   ########.fr       */
+/*   Updated: 2026/05/15 14:56:14 by olnovyts         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "libft.h"
+#include "libft/libft.h"
 #include <stdarg.h>
 #include <unistd.h>
 
