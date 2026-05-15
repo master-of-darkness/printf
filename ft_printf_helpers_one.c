@@ -43,6 +43,8 @@ int	print_pointer(va_list *list)
 	if (!list)
 		return (-1);
 	addr = (unsigned long)va_arg(*list, void *);
+	if (addr == 0)
+		return (write(1, "(nil)", 5));
 	count = 0;
 	ret = write(1, "0x", 2);
 	if (ret == -1)
