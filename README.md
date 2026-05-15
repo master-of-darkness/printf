@@ -7,7 +7,7 @@ Detailed mask description:
 - **%s** - string (as definied by C standart)
 - **%c** - character
 - **%d** - decimal
-- **%i** - printf trears %d and %i *the same way*
+- **%i** - printf treats %d and %i *the same way*
 - **%x** - hex (lowercase)
 - **%X** - hex (uppercase)
 - **%u** - unsigned int
