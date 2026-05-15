@@ -5,9 +5,7 @@ LIBFT_DIR = libft
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
 
-SRCS = ft_printf.c \
-	ft_printf_helpers_one.c \
-	ft_printf_helpers_two.c
+SRCS = ft_printf.c ft_printf_helpers_one.c ft_printf_helpers_two.c
 
 OBJECTS = $(SRCS:.c=.o)
 
